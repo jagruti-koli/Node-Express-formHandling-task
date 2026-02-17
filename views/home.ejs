@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Home</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f0f2f5;
+      padding: 30px;
+    }
+
+    .card {
+      background: #fff;
+      padding: 20px;
+      width: 300px;
+      border-radius: 10px;
+      box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+    }
+
+    a {
+      display: inline-block;
+      margin-bottom: 20px;
+      text-decoration: none;
+      color: #e85c7a;
+      font-weight: 600;
+    }
+  </style>
+</head>
+<body>
+
+<a href='/productform'>+ Add Product</a>
+
+<div class="card">
+  <h3><%= data.title %></h3>
+  <p>Price: $<%= data.price %></p>
+  <p>Category: <%= data.category %></p>
+  <p>Stock: <%= data.stock %></p>
+  <p>Brand: <%= data.brand %></p>
+  <p>Description: <%= data.description %></p>
+</div>
+
+</body>
+</html>
